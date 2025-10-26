@@ -1,0 +1,44 @@
+Ticket Info
+ Plate Number: EZ123AB
+ Size: 4
+ Entry: Sun Oct 26 17:02:20 CET 2025
+ Exit: Sun Oct 26 18:02:20 CET 2025
+ Hour: 1
+ Fee: 20.0
+
+Size Info: 1 = Motorcycle, 2 = Car, 3 = Truck
+
+
+Ticket Info
+ Plate Number: FP678CD
+ Size: 2
+ Entry: Sun Oct 26 18:02:20 CET 2025
+ Exit: Sun Oct 26 19:02:20 CET 2025
+ Hour: 1
+ Fee: 10.0
+
+Size Info: 1 = Motorcycle, 2 = Car, 3 = Truck
+
+
+Ticket Info
+ Plate Number: GD905RM
+ Size: 1
+ Entry: Sun Oct 26 19:02:20 CET 2025
+ Exit: Sun Oct 26 20:02:20 CET 2025
+ Hour: 1
+ Fee: 5.0
+
+Size Info: 1 = Motorcycle, 2 = Car, 3 = Truck
+
+
+Ticket Info
+ Plate Number: DA321FD
+ Size: 2
+ Entry: Sun Oct 26 20:02:20 CET 2025
+ Exit: Sun Oct 26 21:02:20 CET 2025
+ Hour: 1
+ Fee: 10.0
+
+Size Info: 1 = Motorcycle, 2 = Car, 3 = Truck
+
+
